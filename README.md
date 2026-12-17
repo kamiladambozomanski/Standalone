@@ -1,25 +1,29 @@
 # Standalone
 
-Standalone is an Unreal Engine plugin designed for Multiplayer games, able to launch packaged game windows and test with launching multiple game instances in seperate windows, each with configurable launch arguments.
+Standalone is an Unreal Engine plugin designed to simplify multiplayer development and testing.
 
-Instead of manually launching windows through .bat commands every time you want to test multiplayer sessions, Standalone provides centralised GUI for managing test enviorment.
+It allows you to launch multiple instances of packaged Unreal Engine games, each in its own window with configurable launch arguments.
+
+Instead of manually launching multiple instances through `.bat` scripts every time you want to test a multiplayer session, Standalone provides a centralised GUI for managing your testing environment.
 
 ## Features
 
-Multi-Window Launching
-Command Line Arguments
-Screen-Resizer
-Logs
+- **Multi-Window Launching** - Launch multiple game instances simultaneously in separate windows.
+- **Command-Line Arguments** - Configure individual launch arguments for each instance.
+- **Screen Resizer** - Customise the resolution and window dimensions of each instance.
+- **Logging Control** - Toggle logging for individual instances.
 
-## How to use
+## How to Use
 
-1. Create a /Plugins folder in your Unreal Engine project.
-2. Paste it in.
-3. Compile from source.
-4. If not enabled, enable in plugins.
+1. Create a `Plugins` folder in your Unreal Engine project directory, if one doesn't already exist.
+2. Place the Standalone plugin inside the `Plugins` folder.
+3. Compile the project from source.
+4. If the plugin isn't already enabled, enable it through the Unreal Engine Plugins window.
+5. Open the Standalone interface and configure your instances.
 
-### Screenshot
-![Main Interface](image.png)
+## Screenshot
+
+![Standalone Main Interface](image.png)
 
 ## AI Disclosure
 
@@ -27,7 +31,7 @@ This project was developed with the assistance of AI-generated code and content.
 
 All implementation, integration, testing, and project direction remain the responsibility of the project author.
 
-## Lisence
+## Licence
 
 Copyright (c) 2026 Kamil Adam Bozomanski
 
@@ -37,4 +41,4 @@ You are free to use, modify, copy, redistribute, and reupload this project, prov
 
 You may not sell, monetise, or otherwise commercially exploit this project, in whole or in part, including through paid distribution, advertising revenue, or paid marketplace listings.
 
-Use of this Software within personal or commercial projects is permitted, provided that the Standalone itself is not sold, monetised, or commercially redistributed.
+Use of this Software within personal or commercial projects is permitted, provided that Standalone itself is not sold, monetised, or commercially redistributed.
