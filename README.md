@@ -21,6 +21,12 @@ Logs
 ### Screenshot
 ![Main Interface](image.png)
 
+## AI Disclosure
+
+This project was developed with the assistance of AI-generated code and content. Portions of the source code may have been generated or refined using AI tools.
+
+All implementation, integration, testing, and project direction remain the responsibility of the project author.
+
 ## Lisence
 
 Copyright (c) 2026 Kamil Adam Bozomanski
