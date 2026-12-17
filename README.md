@@ -18,8 +18,8 @@ Logs
 3. Compile from source.
 4. If not enabled, enable in plugins.
 
-### Main Interface
-![image.png]
+### Screenshot
+![Main Interface](image.png)
 
 ## Lisence
 
