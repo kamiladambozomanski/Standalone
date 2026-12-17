@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Standalone Launch Button",
+	"Description": "Adds a one-click standalone game launch button (and an argument/settings dropdown) next to Play in the Level Editor toolbar. Paths are auto-detected from the running editor and open project.",
+	"Category": "Editor",
+	"CreatedBy": "Project",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"EnabledByDefault": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "StandaloneLaunch",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
